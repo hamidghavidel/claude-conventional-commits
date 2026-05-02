@@ -1,6 +1,6 @@
 # claude-conventional-commits
 
-A Claude Code skill that generates [Conventional Commits](https://www.conventionalcommits.org/) v1.0.0 compliant git commit messages.
+A Claude Code skill that generates Conventional Commits v1.0.0 compliant git commit messages.
 
 ## Overview
 
